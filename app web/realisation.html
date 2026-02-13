@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations | BUILDING CONSTRUCTION ONE Sarlu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo/logo.jpg">
+</head>
+<body>
+    <!-- EN-TÊTE -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo/logo.jpg" alt="Logo BUILDING CONSTRUCTION ONE" width="180">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="realisation.html" class="active">Réalisations</a></li>
+                    <li><a href="contact.html">Contact & Devis</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Ouvrir le menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <!-- Bannière Galerie -->
+        <section class="hero" style="background: linear-gradient(rgba(30, 58, 92, 0.9), rgba(30, 58, 92, 0.9)), url('../images/gallery/gallery-hero.jpg') center/cover; min-height: 60vh; padding: 100px 0;">
+            <div class="container hero-content">
+                <h1 style="color:  rgb(214, 194, 15);">Nos Réalisations</h1>
+                <p class="tagline">Portfolio de nos projets de construction à Kinshasa et au-delà</p>
+            </div>
+        </section>
+
+        <!-- Statistiques -->
+        <section class="section stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item fade-in">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Projets Réalisés</div>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <div class="stat-number" data-count="120">0</div>
+                        <div class="stat-label">Bâtiments Résidentiels</div>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <div class="stat-number" data-count="85">0</div>
+                        <div class="stat-label">Projets Commerciaux</div>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">Clients Satisfaits</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtres Galerie -->
+        <section class="section gallery-section">
+            <div class="container">
+                <h2 class="text-center">Notre Portfolio</h2>
+                <p class="section-subtitle">Explorez nos réalisations par catégorie</p>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                    <button class="filter-btn" data-filter="residential">Résidentiel</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="renovation">Rénovation</button>
+                    <button class="filter-btn" data-filter="public">Travaux Publics</button>
+                </div>
+
+                <!-- Galerie d'images -->
+                <div class="gallery-container">
+                    <!-- Projet 1 - Résidentiel -->
+                    <div class="gallery-item residential fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant1.jpg" alt="Résidence Les Cèdres - Gombe" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Résidence Les Cèdres</h3>
+                                    <p>Complexe de 12 villas à Gombe</p>
+                                    <span class="project-year">2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Résidence Les Cèdres</h4>
+                            <p>Gombe, Kinshasa • 12 villas de standing • Livraison 2023</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 - Commercial -->
+                    <div class="gallery-item commercial fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant2.jpg" alt="Centre Commercial Kin Plaza" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Kin Plaza</h3>
+                                    <p>Centre commercial de 8000m²</p>
+                                    <span class="project-year">2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Kin Plaza Shopping Center</h4>
+                            <p>Limeté, Kinshasa • 8000m² • 45 boutiques • Parking 300 places</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 - Rénovation -->
+                    <div class="gallery-item renovation fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant3.jpg" alt="Rénovation Siège Social Banque" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Siège Social BCDC</h3>
+                                    <p>Rénovation complète</p>
+                                    <span class="project-year">2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Rénovation Siège Social BCDC</h4>
+                            <p>Boulevard du 30 Juin • Structure antisismique • Façade moderne</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 4 - Public -->
+                    <div class="gallery-item public fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant4.jpg" alt="École Primaire Lukunga" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>École Lukunga</h3>
+                                    <p>École primaire 12 classes</p>
+                                    <span class="project-year">2021</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>École Primaire Lukunga</h4>
+                            <p>Commune de Ngaliema • 12 salles de classe • Terrain de sport</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 5 - Résidentiel -->
+                    <div class="gallery-item residential fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant5.jpg" alt="Immeuble Le Floréal" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Le Floréal</h3>
+                                    <p>Immeuble R+6</p>
+                                    <span class="project-year">2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Immeuble Le Floréal</h4>
+                            <p>Binza, Kinshasa • 24 appartements • Ascenseur • Sécurité 24h/24</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 6 - Commercial -->
+                    <div class="gallery-item commercial fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant6.jpg" alt="Entrepôt Logistique" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Entrepôt Logistique</h3>
+                                    <p>5000m² de stockage</p>
+                                    <span class="project-year">2021</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Plateforme Logistique</h4>
+                            <p>N'djili • 5000m² • Quai de chargement • Sécurité incendie</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 7 - Public -->
+                    <div class="gallery-item public fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant7.jpg" alt="Routes Masina" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Voirie Masina</h3>
+                                    <p>5km de routes</p>
+                                    <span class="project-year">2020</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Réseau Voirie Masina</h4>
+                            <p>Commune de Masina • 5km de routes • Éclairage public • Drainage</p>
+                        </div>
+                    </div>
+
+                    <!-- Projet 8 - Rénovation -->
+                    <div class="gallery-item renovation fade-in">
+                        <div class="gallery-image-container">
+                            <img src="images/general/chant8.jpg" alt="Villa Coloniale Restaurée" class="gallery-image">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Villa Coloniale</h3>
+                                    <p>Restauration patrimoniale</p>
+                                    <span class="project-year">2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Restauration Villa Coloniale</h4>
+                            <p>Gombe • Patrimoine architectural • Matériaux d'origine • Modernisation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bouton Voir Plus -->
+                <div class="text-center" style="margin-top: 50px;">
+                    <button class="btn btn-primary" id="loadMore">
+                        <i class="fas fa-plus"></i> Voir Plus de Projets
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Études de Cas -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="text-center" style="color:  rgb(214, 194, 15);">Études de Cas</h2>
+                <p class="section-subtitle" style="text-align: center;">Détails sur nos projets phares</p>
+                
+                <div class="case-studies">
+                    <!-- Étude 1 -->
+                    <div class="case-study fade-in">
+                        <div class="case-study-image">
+                            <img src="images/general/chant9.jpg" alt="Kin Plaza - Étude de Cas">
+                        </div>
+                        <div class="case-study-content">
+                            <h3>Kin Plaza Shopping Center</h3>
+                            <div class="case-tags">
+                                <span class="case-tag commercial">Commercial</span>
+                                <span class="case-tag">15 mois</span>
+                                <span class="case-tag">8000m²</span>
+                            </div>
+                            <p><strong>Défi :</strong> Construire un centre commercial moderne dans un quartier dense avec des contraintes d'accès et de logistique.</p>
+                            <p><strong>Solution :</strong> Planification minutieuse des livraisons hors heures de pointe, utilisation de techniques de construction sèche pour réduire les nuisances, implantation d'un système de parking intelligent.</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Livraison 2 semaines avant délai</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Budget respecté à 100%</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Zéro incident sécurité</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Étude 2 -->
+                    <div class="case-study fade-in">
+                        <div class="case-study-image">
+                            <img src="images/general/chant10.jpg" alt="Résidence Les Cèdres - Étude de Cas">
+                        </div>
+                        <div class="case-study-content">
+                            <h3>Résidence Les Cèdres</h3>
+                            <div class="case-tags">
+                                <span class="case-tag residential">Résidentiel</span>
+                                <span class="case-tag">18 mois</span>
+                                <span class="case-tag">12 villas</span>
+                            </div>
+                            <p><strong>Défi :</strong> Créer un ensemble harmonieux de villas haut de gamme tout en préservant les arbres centenaires existants sur le terrain.</p>
+                            <p><strong>Solution :</strong> Étude topographique approfondie, implantation des villas autour des arbres existants, utilisation de fondations spéciales pour minimiser l'impact racinaire, intégration paysagère naturelle.</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>96% des arbres préservés</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Certification énergétique A</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Ventes réalisées avant livraison</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Témoignages Clients -->
+        <section class="section">
+            <div class="container">
+                <h2 class="text-center" style="color:  rgb(214, 194, 15);">Ce Que Disent Nos Clients</h2>
+                
+                <div class="testimonials-gallery">
+                    <div class="testimonial-card fade-in">
+                        <div class="testimonial-content">
+                            <p>"La construction de notre Eglise locale a été réalisée dans les délais et le budget. L'équipe a fait preuve d'un professionnalisme remarquable."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="images/general/1768555946993.jpg" alt="Client Entreprise">
+                            <div>
+                                <h4>Pasteur Elie GBEYA</h4>
+                                <p>Pasteur Assistant ,Eglise Terre de Grâce</p>
+                                <div class="project-ref">Projet : Eglise Terre de Grâce</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card fade-in">
+                        <div class="testimonial-content">
+                            <p>"Notre maison a été construite avec une attention aux détails exceptionnelle. Quelques mois après, tout est parfait."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="images/general/couple bosua.jpg" alt="Client Particulier">
+                            <div>
+                                <h4>Couple Mr Benjamin et Madame Esther BOSUA</h4>
+                                <p>Propriétaire, Maison Masina Petrocongo</p>
+                                <div class="project-ref">Projet : Maison  familiale</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appel à l'action -->
+        <section class="cta">
+            <div class="container">
+                <h2>Votre Projet Ici</h2>
+                <p>Que ce soit une maison, un immeuble, ou un projet commercial, nous avons l'expertise pour le réaliser.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-pencil-alt"></i> Parler de votre projet
+                    </a>
+                    <a href="tel:+243000000000" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Appeler un expert
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Colonne 1 : Logo et description -->
+                <div class="footer-col">
+                    <img src="images/logo/logo.jpg" alt="Logo" width="150" class="footer-logo">
+                    <p><strong>BUILDING CONSTRUCTION ONE Sarlu</strong><br>
+                    Entreprise Générale de Construction<br>
+                    Kinshasa, République Démocratique du Congo</p>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="apropos.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="realisation.html">Réalisations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Coordonnées -->
+                <div class="footer-col">
+                    <h4>Nous Contacter</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Adresse: Avenue du Commerce, Limeté, Kinshasa</li>
+                        <li><i class="fas fa-phone"></i> Téléphone: <a href="tel:+243820841783">+243 82 084 1783</a></li>
+                        <li><i class="fas fa-envelope"></i> Email: <a href="mailto:contact@buildingone.cd">contact@buildingone.cd</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4 : Réseaux sociaux -->
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Exaucé NDUKA - Axion TECH . Tous droits réservés.</p>
+                <p><a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Lightbox Modal -->
+    <div id="imageLightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImage">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+        <a class="lightbox-prev">&#10094;</a>
+        <a class="lightbox-next">&#10095;</a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="../js/main.js"></script>
+    
+    <!-- Styles spécifiques à cette page -->
+    <style>
+        /* Statistiques */
+        .stats-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, var(--bleu-fonce) 0%, var(--bleu-base) 100%);
+            color: white;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--jaune-vif);
+            margin-bottom: 10px;
+            font-family: var(--font-heading);
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* Filtres */
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0 30px;
+        }
+        
+        .filter-btn {
+            padding: 10px 25px;
+            background: var(--gris-clair);
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--bleu-fonce);
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--jaune-vif);
+            color: var(--bleu-fonce);
+        }
+        
+        /* Galerie */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: white;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .gallery-image-container {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover .gallery-image {
+            transform: scale(1.05);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(30, 58, 92, 0.9), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .overlay-content h3 {
+            color: white;
+            margin: 0 0 5px 0;
+            font-size: 1.3rem;
+        }
+        
+        .overlay-content p {
+            color: rgba(255,255,255,0.9);
+            margin: 0 0 10px 0;
+            font-size: 0.9rem;
+        }
+        
+        .project-year {
+            display: inline-block;
+            background: var(--jaune-vif);
+            color: var(--bleu-fonce);
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .gallery-info {
+            padding: 20px;
+        }
+        
+        .gallery-info h4 {
+            margin: 0 0 10px 0;
+            color: var(--bleu-fonce);
+        }
+        
+        .gallery-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--gris-texte);
+        }
+        
+        /* Études de Cas */
+        .case-studies {
+            max-width: 1000px;
+            margin: 40px auto 0;
+        }
+        
+        .case-study {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .case-study-image {
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+        
+        .case-study-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .case-tags {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+            flex-wrap: wrap;
+        }
+        
+        .case-tag {
+            padding: 5px 15px;
+            background: var(--gris-clair);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        
+        .case-tag.commercial {
+            background: #e3f2fd;
+            color: var(--bleu-base);
+        }
+        
+        .case-tag.residential {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+        
+        .case-results {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .result-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: var(--bleu-base);
+        }
+        
+        .result-item i {
+            color: var(--jaune-vif);
+        }
+        
+        /* Témoignages */
+        .testimonials-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 25px;
+            color: var(--gris-texte);
+            border-left: 3px solid var(--jaune-vif);
+            padding-left: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .project-ref {
+            font-size: 0.85rem;
+            color: var(--bleu-base);
+            margin-top: 5px;
+        }
+        
+        /* Lightbox */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            padding-top: 100px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            animation: fadeIn 0.3s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .lightbox-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 80vh;
+        }
+        
+        .lightbox-caption {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 700px;
+            text-align: center;
+            color: #ccc;
+            padding: 10px 0;
+            font-size: 1.1rem;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: 30px;
+            right: 45px;
+            color: #f1f1f1;
+            font-size: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .lightbox-close:hover {
+            color: var(--jaune-vif);
+        }
+        
+        .lightbox-prev,
+        .lightbox-next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 16px;
+            margin-top: -50px;
+            color: white;
+            font-weight: bold;
+            font-size: 30px;
+            transition: 0.3s;
+            user-select: none;
+        }
+        
+        .lightbox-prev {
+            left: 30px;
+        }
+        
+        .lightbox-next {
+            right: 30px;
+        }
+        
+        .lightbox-prev:hover,
+        .lightbox-next:hover {
+            color: var(--jaune-vif);
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .case-study {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .stat-number {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .case-study {
+                padding: 25px;
+            }
+            
+            .gallery-filters {
+                gap: 8px;
+            }
+            
+            .filter-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+    
+    <!-- Scripts spécifiques à cette page -->
+    <script>
+        // Mise à jour de l'année dans le footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Animation des statistiques
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.getAttribute('data-count'));
+                const duration = 2000; // 2 secondes
+                const increment = target / (duration / 16); // 60fps
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(current);
+                }, 16);
+            });
+        }
+        
+        // Filtrage de la galerie
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animation au défilement
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        if (entry.target.classList.contains('stat-item')) {
+                            animateStats();
+                        }
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+            
+            // Filtres
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Retirer la classe active de tous les boutons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Ajouter la classe active au bouton cliqué
+                    button.classList.add('active');
+                    
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Lightbox
+            const galleryImages = document.querySelectorAll('.gallery-image');
+            const lightbox = document.getElementById('imageLightbox');
+            const lightboxImg = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const closeBtn = document.querySelector('.lightbox-close');
+            const prevBtn = document.querySelector('.lightbox-prev');
+            const nextBtn = document.querySelector('.lightbox-next');
+            
+            let currentImageIndex = 0;
+            const imagesArray = Array.from(galleryImages);
+            
+            galleryImages.forEach((img, index) => {
+                img.addEventListener('click', () => {
+                    currentImageIndex = index;
+                    openLightbox();
+                });
+            });
+            
+            function openLightbox() {
+                lightbox.style.display = 'block';
+                lightboxImg.src = imagesArray[currentImageIndex].src;
+                lightboxCaption.textContent = imagesArray[currentImageIndex].alt;
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeLightbox() {
+                lightbox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+            
+            function changeImage(direction) {
+                currentImageIndex += direction;
+                
+                if (currentImageIndex < 0) {
+                    currentImageIndex = imagesArray.length - 1;
+                } else if (currentImageIndex >= imagesArray.length) {
+                    currentImageIndex = 0;
+                }
+                
+                lightboxImg.src = imagesArray[currentImageIndex].src;
+                lightboxCaption.textContent = imagesArray[currentImageIndex].alt;
+            }
+            
+            closeBtn.addEventListener('click', closeLightbox);
+            prevBtn.addEventListener('click', () => changeImage(-1));
+            nextBtn.addEventListener('click', () => changeImage(1));
+            
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+            
+            document.addEventListener('keydown', (e) => {
+                if (lightbox.style.display === 'block') {
+                    if (e.key === 'Escape') closeLightbox();
+                    if (e.key === 'ArrowLeft') changeImage(-1);
+                    if (e.key === 'ArrowRight') changeImage(1);
+                }
+            });
+            
+            // Bouton "Voir Plus"
+            document.getElementById('loadMore').addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Chargement...';
+                this.disabled = true;
+                
+                // Simulation de chargement
+                setTimeout(() => {
+                    alert('Fonctionnalité "Voir Plus" - À implémenter avec une base de données réelle');
+                    this.innerHTML = '<i class="fas fa-plus"></i> Voir Plus de Projets';
+                    this.disabled = false;
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,787 @@
+/* ============================================
+   BUILDING CONSTRUCTION ONE - DESIGN ÉPURÉ 3 COULEURS
+   ============================================ */
+
+/* 1. VARIABLES & RESET - PALETTE 3 COULEURS */
+:root {
+    /* PALETTE STRICTE : JAUNE, BLEU, BLANC */
+    --bleu-fonce: #1e3a5c;      /* Bleu marine professionnel */
+    --bleu-base: #2a5a9c;       /* Bleu principal */
+    --jaune-vif: #ffc107;       /* Jaune or énergique */
+    --jaune-dor: #e6ac00;       /* Jaune doré pour hover */
+    --blanc-pure: #ffffff;
+    --gris-clair: #f8f9fa;
+    --gris-texte: #495057;
+    
+    /* TYPOGRAPHIE PROFESSIONNELLE */
+    --font-heading: 'Montserrat', 'Segoe UI', sans-serif;
+    --font-body: 'Open Sans', 'Roboto', sans-serif;
+    
+    /* EFFETS SOBRES */
+    --radius: 8px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+}
+
+/* 2. RESET & BASE OPTIMISÉE */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); color: var(--gris-texte); line-height: 1.6; }
+
+/* 3. CONTAINER & ESPACEMENTS COHÉRENTS */
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 80px 0; }
+
+/* 4. TYPOGRAPHIE DORÉE & HIÉRARCHIE CLAIRE */
+h1, h2, h3, h4 { 
+    font-family: var(--font-heading); 
+    font-weight: 700; 
+    color: var(--bleu-fonce);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+h1 { font-size: 2.8rem; }
+h2 { 
+    font-size: 2.2rem; 
+    text-align: center; 
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--jaune-vif);
+}
+h3 { font-size: 1.5rem; }
+p { margin-bottom: 1.2rem; }
+
+/* 5. EN-TÊTE MINIMALISTE */
+.site-header {
+    background: var(--blanc-pure);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    height: 60px; /* Hauteur fixe pour logo */
+    width: auto;
+}
+.logo img {
+    height: 100%;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+}
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.main-nav a {
+    color: var(--bleu-fonce);
+    font-weight: 600;
+    padding: 8px 0;
+    position: relative;
+    transition: var(--transition);
+}
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--jaune-dor);
+}
+.main-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--jaune-vif);
+    transition: width 0.3s ease;
+}
+.main-nav a:hover::after,
+.main-nav a.active::after {
+    width: 100%;
+}
+.menu-toggle { display: none; }
+
+/* 6. BANNIÈRE HÉROÏQUE SIMPLE */
+.hero {
+    background: linear-gradient(rgba(30, 58, 92, 0.9), rgba(30, 58, 92, 0.9)), 
+                url('../images/general/hero-bg.jpg') center/cover;
+    color: var(--blanc-pure);
+    padding: 120px 0;
+    text-align: center;
+}
+.hero h1 { 
+    color: var(--blanc-pure); 
+    margin-bottom: 1.5rem;
+}
+.hero .tagline {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    opacity: 0.9;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* 7. BOUTONS ÉLÉGANTS */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+}
+.btn-primary {
+    background: var(--jaune-vif);
+    color: var(--bleu-fonce);
+}
+.btn-primary:hover {
+    background: var(--jaune-dor);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+.btn-secondary {
+    background: transparent;
+    color: var(--blanc-pure);
+    border: 2px solid var(--blanc-pure);
+}
+.btn-secondary:hover {
+    background: var(--blanc-pure);
+    color: var(--bleu-fonce);
+    transform: translateY(-2px);
+}
+
+/* 8. SECTION À PROPOS */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.about-image {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: var(--transition);
+}
+.about-image:hover img {
+    transform: scale(1.03);
+}
+
+/* 9. SERVICES - CARTES SOBRES */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 2rem;
+}
+.service-card {
+    background: var(--blanc-pure);
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border-top: 3px solid transparent;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--jaune-vif);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.service-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--bleu-base);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.2rem;
+    color: var(--blanc-pure);
+    font-size: 1.2rem;
+}
+.service-card:hover .service-icon {
+    background: var(--jaune-vif);
+    color: var(--bleu-fonce);
+}
+
+/* 10. VALEURS */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 2rem;
+}
+.value-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--gris-clair);
+    border-radius: var(--radius);
+}
+.value-item i {
+    color: var(--bleu-base);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.value-item:hover i {
+    color: var(--jaune-vif);
+}
+
+/* 11. TÉMOIGNAGES */
+.testimonials-slider {
+    max-width: 800px;
+    margin: 2rem auto 0;
+}
+.testimonial {
+    background: var(--blanc-pure);
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin: 15px;
+    border-left: 4px solid var(--jaune-vif);
+}
+
+/* 12. CTA */
+.cta {
+    background: var(--bleu-base);
+    color: var(--blanc-pure);
+    text-align: center;
+    padding: 60px 0;
+}
+.cta h2 { color: var(--blanc-pure); }
+.cta h2::after { background: var(--jaune-vif); }
+.cta p { 
+    max-width: 700px; 
+    margin: 0 auto 2rem; 
+    opacity: 0.9;
+}
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* 13. FOOTER */
+.site-footer {
+    background: var(--bleu-fonce);
+    color: var(--blanc-pure);
+    padding: 60px 0 20px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.footer-col h4 {
+    color: var(--blanc-pure);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+.footer-col ul { list-style: none; }
+.footer-col a {
+    color: rgba(255,255,255,0.8);
+    transition: var(--transition);
+}
+.footer-col a:hover {
+    color: var(--jaune-vif);
+    padding-left: 5px;
+}
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 1rem;
+}
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    color: var(--blanc-pure);
+}
+.social-links a:hover {
+    background: var(--jaune-vif);
+    color: var(--bleu-fonce);
+    transform: translateY(-3px);
+}
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.6);
+}
+
+/* 14. RESPONSIVE */
+@media (max-width: 992px) {
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 2rem; }
+    .hero { padding: 90px 0; }
+}
+
+@media (max-width: 768px) {
+    .about-content { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: var(--bleu-fonce);
+        cursor: pointer;
+    }
+    .main-nav {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        background: var(--blanc-pure);
+        padding: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        transition: left 0.3s ease;
+    }
+    .main-nav.active { left: 0; }
+    .main-nav ul { flex-direction: column; gap: 0; }
+    .main-nav li { border-bottom: 1px solid #eee; }
+    .main-nav a { display: block; padding: 15px 0; }
+    
+    .cta-buttons { flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 576px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.7rem; }
+    .section { padding: 60px 0; }
+    .hero { padding: 70px 0; }
+    .btn { padding: 10px 22px; }
+}
+
+/* 15. ANIMATIONS DISCRÈTES */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 16. STYLES POUR LE LOGO RECTANGULAIRE */
+.logo-container {
+    height: 60px; /* Hauteur fixe pour espacement */
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 50px; /* Hauteur du logo */
+    width: auto;
+    max-width: 150px; /* Largeur maximale pour forme rectangle */
+    object-fit: contain;
+}
+
+/* ============================================
+   BUILDING CONSTRUCTION ONE - DESIGN ÉPURÉ 3 COULEURS
+   ============================================ */
+
+/* 1. VARIABLES & RESET - PALETTE 3 COULEURS */
+:root {
+    /* PALETTE STRICTE : JAUNE, BLEU, BLANC */
+    --bleu-fonce: #1e3a5c;
+    --bleu-base: #2a5a9c;
+    --jaune-vif: #ffc107;
+    --jaune-dor: #e6ac00;
+    --blanc-pure: #ffffff;
+    --gris-clair: #f8f9fa;
+    --gris-texte: #495057;
+    
+    /* TYPOGRAPHIE PROFESSIONNELLE */
+    --font-heading: 'Montserrat', 'Segoe UI', sans-serif;
+    --font-body: 'Open Sans', 'Roboto', sans-serif;
+    
+    /* EFFETS SOBRES */
+    --radius: 8px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+}
+
+/* 2. RESET COMPLET - CORRECTION DES LIENS */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* SUPPRESSION DES SOULIGNEMENTS PAR DÉFAUT */
+a, a:link, a:visited, a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Réapplique seulement où nécessaire */
+.main-nav a:hover,
+.footer-col a:hover,
+.contact-info a:hover {
+    text-decoration: none; /* On garde nos effets CSS personnalisés */
+}
+
+html { scroll-behavior: smooth; }
+body { 
+    font-family: var(--font-body); 
+    color: var(--gris-texte); 
+    line-height: 1.6; 
+}
+
+/* Le reste du CSS reste inchangé... */
+/* ============================================
+   IDENTITÉ VISUELLE PAR PAGE
+   ============================================ */
+
+/* 1. PAGE ACCUEIL (index.html) - DÉJÀ EXISTANTE */
+body.page-home .hero h1 {
+    color: var(--blanc-pure);
+}
+
+body.page-home .section h2 {
+    color: var(--bleu-fonce);
+    border-bottom: 3px solid var(--jaune-vif);
+}
+
+/* 2. PAGE À PROPOS (about.html) - Ton chaleureux */
+body.page-about {
+    background-color: var(--blanc-pure);
+}
+
+body.page-about .hero h1 {
+    color: var(--blanc-pure);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+body.page-about .section h2 {
+    color: var(--bleu-fonce);
+    border-bottom: 3px solid var(--jaune-dor);
+}
+
+body.page-about .section h3 {
+    color: var(--bleu-base);
+}
+
+body.page-about .timeline-year {
+    background: var(--jaune-dor);
+    color: var(--bleu-fonce);
+    font-weight: bold;
+}
+
+/* 3. PAGE SERVICES (services.html) - Ton professionnel */
+body.page-services {
+    background-color: #f9fafb;
+}
+
+body.page-services .hero h1 {
+    color: var(--blanc-pure);
+    background: linear-gradient(90deg, var(--bleu-base), var(--bleu-fonce));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+body.page-services .section h2 {
+    color: var(--bleu-fonce);
+    border-bottom: 3px solid var(--bleu-base);
+    padding-bottom: 10px;
+}
+
+body.page-services .service-detail-card {
+    border-left: 5px solid var(--bleu-base);
+    border-top: 1px solid #e0e0e0;
+}
+
+body.page-services .service-detail-card:hover {
+    border-left-color: var(--jaune-vif);
+    box-shadow: 0 10px 30px rgba(42, 90, 156, 0.15);
+}
+
+/* 4. PAGE RÉALISATIONS (gallery.html) - Ton énergique */
+body.page-gallery {
+    background-color: var(--blanc-pure);
+}
+
+body.page-gallery .hero h1 {
+    color: var(--blanc-pure);
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+body.page-gallery .section h2 {
+    color: var(--bleu-fonce);
+    border-bottom: 3px solid var(--jaune-vif);
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+body.page-gallery .stat-number {
+    color: var(--jaune-vif);
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.1);
+}
+
+body.page-gallery .filter-btn.active {
+    background: var(--jaune-vif);
+    color: var(--bleu-fonce);
+    font-weight: bold;
+}
+
+body.page-gallery .gallery-item:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* 5. PAGE CONTACT (contact.html) - Ton rassurant */
+body.page-contact {
+    background-color: #f0f4f8;
+}
+
+body.page-contact .hero h1 {
+    color: var(--blanc-pure);
+    font-weight: 800;
+}
+
+body.page-contact .section h2 {
+    color: var(--bleu-fonce);
+    border-bottom: 3px solid var(--bleu-base);
+}
+
+body.page-contact .contact-method {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    border-left: 4px solid var(--bleu-base);
+    transition: var(--transition);
+}
+
+body.page-contact .contact-method:hover {
+    border-left-color: var(--jaune-vif);
+    transform: translateX(5px);
+}
+
+body.page-contact .form-group input:focus,
+body.page-contact .form-group select:focus,
+body.page-contact .form-group textarea:focus {
+    border-color: var(--jaune-vif);
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.2);
+}
+
+body.page-contact .btn-primary {
+    background: linear-gradient(135deg, var(--bleu-base) 0%, var(--bleu-fonce) 100%);
+    color: white;
+    font-weight: bold;
+}
+
+body.page-contact .btn-primary:hover {
+    background: linear-gradient(135deg, var(--jaune-vif) 0%, var(--jaune-dor) 100%);
+    color: var(--bleu-fonce);
+}
+
+/* 6. COULEURS SPÉCIFIQUES PAR ÉLÉMENT */
+/* Pour les titres h1 dans les sections (pas dans le hero) */
+.section h1 {
+    color: var(--bleu-fonce);
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section h1::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    height: 4px;
+    background: var(--jaune-vif);
+    border-radius: 2px;
+}
+
+/* Variation pour chaque page */
+body.page-about .section h1::after {
+    background: linear-gradient(to right, var(--jaune-vif), var(--jaune-dor));
+}
+
+body.page-services .section h1::after {
+    background: linear-gradient(to right, var(--bleu-base), var(--bleu-fonce));
+}
+
+body.page-gallery .section h1::after {
+    background: linear-gradient(to right, var(--jaune-vif), #ff9800);
+}
+
+body.page-contact .section h1::after {
+    background: linear-gradient(to right, var(--bleu-base), #1a365d);
+}
+
+/* 7. EN-TÊTES DE SECTION SPÉCIFIQUES */
+.page-header {
+    background: linear-gradient(135deg, var(--bleu-fonce) 0%, var(--bleu-base) 100%);
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 60px;
+}
+
+.page-header h1 {
+    color: white;
+    font-size: 3rem;
+}
+
+.page-header p {
+    color: rgba(255,255,255,0.9);
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 8. BADGES DE CATÉGORIE */
+.category-badge {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.badge-residential {
+    background: rgba(42, 90, 156, 0.1);
+    color: var(--bleu-base);
+    border: 1px solid var(--bleu-base);
+}
+
+.badge-commercial {
+    background: rgba(255, 193, 7, 0.1);
+    color: var(--jaune-dor);
+    border: 1px solid var(--jaune-dor);
+}
+
+.badge-renovation {
+    background: rgba(106, 90, 205, 0.1);
+    color: #6a5acd;
+    border: 1px solid #6a5acd;
+}
+
+.badge-public {
+    background: rgba(46, 204, 113, 0.1);
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+}
+
+/* 9. ANIMATIONS SPÉCIFIQUES PAR PAGE */
+body.page-about .fade-in {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+body.page-services .fade-in {
+    animation: fadeInLeft 0.8s ease forwards;
+}
+
+body.page-gallery .fade-in {
+    animation: fadeInRight 0.8s ease forwards;
+}
+
+body.page-contact .fade-in {
+    animation: fadeInScale 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 10. RESPONSIVE PAR PAGE */
+@media (max-width: 768px) {
+    body.page-about .timeline-year {
+        width: 50px;
+        height: 50px;
+        font-size: 1rem;
+    }
+    
+    body.page-services .service-detail-card {
+        padding: 25px;
+    }
+    
+    body.page-gallery .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    body.page-contact .contact-method {
+        padding: 15px;
+    }
+    
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+}
